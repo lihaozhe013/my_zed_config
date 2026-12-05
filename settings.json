@@ -137,7 +137,8 @@
   },
   "terminal": {
     "font_family": "JetBrains Mono",
-    "font_fallbacks": ["Noto Sans SC"]
+    "font_fallbacks": ["Noto Sans SC"],
+    "detect_venv": "off"
   },
   "ui_font_size": 16,
   "languages": {
