@@ -1,6 +1,7 @@
 {
   "diff_view_style": "unified",
   "agent": {
+    "enable_feedback": false,
     "sandbox_permissions": {
       "allow_unsandboxed": true
     },
@@ -144,34 +145,5 @@
     "font_fallbacks": ["Noto Sans SC"],
     "detect_venv": "off"
   },
-  "ui_font_size": 16,
-  "languages": {
-    "C": {
-      "language_servers": []
-    },
-    "C++": {
-      "language_servers": []
-    },
-    "Go": {
-      "language_servers": []
-    },
-    "JavaScript": {
-      "language_servers": []
-    },
-    "Lua": {
-      "language_servers": []
-    },
-    "Python": {
-      "language_servers": []
-    },
-    "Rust": {
-      "language_servers": []
-    },
-    "TypeScript": {
-      "language_servers": []
-    },
-    "Zig": {
-      "language_servers": []
-    }
-  }
+  "ui_font_size": 16
 }
