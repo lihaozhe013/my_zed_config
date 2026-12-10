@@ -2,6 +2,7 @@
   "diff_view_style": "unified",
   "agent": {
     "enable_feedback": false,
+    "expand_terminal_card": false,
     "sandbox_permissions": {
       "allow_unsandboxed": true
     },
