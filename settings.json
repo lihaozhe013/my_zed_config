@@ -45,8 +45,8 @@
   },
   "theme": {
     "mode": "dark",
-    "light": "Ayu Light",
-    "dark": "Ayu Dark"
+    "light": "One Light",
+    "dark": "One Dark"
   },
   "git": {
     "diff_base": "head"
